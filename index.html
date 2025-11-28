@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Solutions | Digital Employee Experience Innovation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Force contact section to be visible */
+        .contact-form,
+        .contact-info-item {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-brain"></i>
+                <span>AI-Solutions</span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#solutions" class="nav-link">Solutions</a></li>
+                <li><a href="#case-studies" class="nav-link">Case Studies</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#articles" class="nav-link">Articles</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#events" class="nav-link">Events</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="admin-login.html" class="nav-link admin-link"><i class="fas fa-lock"></i> Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title animate-slide-up">Innovating the Future of Digital Employee Experience</h1>
+            <p class="hero-subtitle animate-slide-up">AI-powered virtual assistants and rapid prototyping solutions for global industries</p>
+            <div class="hero-buttons animate-fade-in">
+                <a href="#" class="btn btn-primary" onclick="event.preventDefault(); openDemoModal();">Schedule Demo</a>
+                <a href="#contact" class="btn btn-outline">Get Started</a>
+                <a href="#solutions" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Solutions</h2>
+                <p class="section-subtitle">Cutting-edge AI solutions tailored to your business needs</p>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI-Powered Virtual Assistant</h3>
+                    <p>Intelligent conversational AI that enhances customer support and automates routine tasks, improving operational efficiency.</p>
+                    <button class="card-btn" onclick="openSolutionModal('virtual-assistant')">
+                        <i class="fas fa-arrow-right"></i> Learn More
+                    </button>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Rapid Prototyping</h3>
+                    <p>Affordable and fast prototyping solutions that accelerate your product development cycle from concept to reality.</p>
+                    <button class="card-btn" onclick="openSolutionModal('prototyping')">
+                        <i class="fas fa-arrow-right"></i> Learn More
+                    </button>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Digital Experience Analytics</h3>
+                    <p>Advanced analytics to monitor and optimize digital employee experience, driving productivity and satisfaction.</p>
+                    <button class="card-btn" onclick="openSolutionModal('analytics')">
+                        <i class="fas fa-arrow-right"></i> Learn More
+                    </button>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Process Automation</h3>
+                    <p>Streamline workflows and eliminate bottlenecks with intelligent automation powered by machine learning.</p>
+                    <button class="card-btn" onclick="openSolutionModal('automation')">
+                        <i class="fas fa-arrow-right"></i> Learn More
+                    </button>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure Integration</h3>
+                    <p>Enterprise-grade security with seamless integration into your existing systems and infrastructure.</p>
+                    <button class="card-btn" onclick="openSolutionModal('integration')">
+                        <i class="fas fa-arrow-right"></i> Learn More
+                    </button>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Employee Engagement</h3>
+                    <p>Tools and platforms designed to boost employee engagement and foster a productive work environment.</p>
+                    <button class="card-btn" onclick="openSolutionModal('engagement')">
+                        <i class="fas fa-arrow-right"></i> Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="case-studies" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Success Stories</h2>
+                <p class="section-subtitle">Real results from real partnerships</p>
+            </div>
+            <div class="case-studies-grid">
+                <div class="case-study-card">
+                    <div class="case-study-image">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800" alt="Manufacturing">
+                        <div class="case-study-overlay">
+                            <span class="industry-tag">Manufacturing</span>
+                        </div>
+                    </div>
+                    <div class="case-study-content">
+                        <h3>Global Manufacturing Corp</h3>
+                        <p>Reduced production downtime by 45% through predictive maintenance AI assistant.</p>
+                        <div class="case-study-stats">
+                            <div class="stat">
+                                <span class="stat-number">45%</span>
+                                <span class="stat-label">Downtime Reduced</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">$2M</span>
+                                <span class="stat-label">Annual Savings</span>
+                            </div>
+                        </div>
+                        <button class="card-btn card-btn-white" onclick="openCaseStudyModal('manufacturing')">
+                            <i class="fas fa-file-alt"></i> View Full Case Study
+                        </button>
+                    </div>
+                </div>
+                <div class="case-study-card">
+                    <div class="case-study-image">
+                        <img src="https://images.unsplash.com/photo-1556740758-90de374c12ad?w=800" alt="Finance">
+                        <div class="case-study-overlay">
+                            <span class="industry-tag">Finance</span>
+                        </div>
+                    </div>
+                    <div class="case-study-content">
+                        <h3>Premier Financial Services</h3>
+                        <p>Automated 80% of customer inquiries with AI virtual assistant, improving response time.</p>
+                        <div class="case-study-stats">
+                            <div class="stat">
+                                <span class="stat-number">80%</span>
+                                <span class="stat-label">Automation Rate</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">3min</span>
+                                <span class="stat-label">Avg Response</span>
+                            </div>
+                        </div>
+                        <button class="card-btn card-btn-white" onclick="openCaseStudyModal('finance')">
+                            <i class="fas fa-file-alt"></i> View Full Case Study
+                        </button>
+                    </div>
+                </div>
+                <div class="case-study-card">
+                    <div class="case-study-image">
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800" alt="Healthcare">
+                        <div class="case-study-overlay">
+                            <span class="industry-tag">Healthcare</span>
+                        </div>
+                    </div>
+                    <div class="case-study-content">
+                        <h3>HealthTech Innovations</h3>
+                        <p>Streamlined patient onboarding process with intelligent form processing and validation.</p>
+                        <div class="case-study-stats">
+                            <div class="stat">
+                                <span class="stat-number">60%</span>
+                                <span class="stat-label">Time Saved</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">95%</span>
+                                <span class="stat-label">Accuracy Rate</span>
+                            </div>
+                        </div>
+                        <button class="card-btn card-btn-white" onclick="openCaseStudyModal('healthcare')">
+                            <i class="fas fa-file-alt"></i> View Full Case Study
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Client Testimonials</h2>
+                <p class="section-subtitle">What our clients say about us</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"AI-Solutions transformed our customer service operations. The virtual assistant handles thousands of inquiries daily with impressive accuracy."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100" alt="Client">
+                        <div>
+                            <h4>James Mitchell</h4>
+                            <p>CTO, TechVenture Inc.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The rapid prototyping service helped us bring our product to market 3 months ahead of schedule. Outstanding team and technology!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100" alt="Client">
+                        <div>
+                            <h4>Sarah Chen</h4>
+                            <p>Product Manager, Innovation Labs</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"Professional, responsive, and innovative. AI-Solutions delivered a solution that exceeded our expectations and improved employee satisfaction."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=100" alt="Client">
+                        <div>
+                            <h4>David Rodriguez</h4>
+                            <p>Director of Operations, Global Logistics</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articles" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Latest Articles</h2>
+                <p class="section-subtitle">Insights and industry trends</p>
+            </div>
+            <div class="articles-grid">
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800" alt="AI Future">
+                        <span class="article-category">AI Innovation</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span><i class="far fa-calendar"></i> Sep 15, 2025</span>
+                            <span><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <h3>The Future of AI in Employee Experience</h3>
+                        <p>Exploring how artificial intelligence is reshaping workplace dynamics and enhancing digital employee experiences across industries.</p>
+                        <button class="article-link" onclick="openArticleModal('ai-future')">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800" alt="Analytics">
+                        <span class="article-category">Business Intelligence</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span><i class="far fa-calendar"></i> Sep 10, 2025</span>
+                            <span><i class="far fa-clock"></i> 7 min read</span>
+                        </div>
+                        <h3>Data-Driven Decision Making with AI</h3>
+                        <p>How modern businesses leverage AI-powered analytics to make informed decisions and drive strategic growth initiatives.</p>
+                        <button class="article-link" onclick="openArticleModal('data-driven')">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=800" alt="Virtual Assistant">
+                        <span class="article-category">Technology</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span><i class="far fa-calendar"></i> Sep 5, 2025</span>
+                            <span><i class="far fa-clock"></i> 6 min read</span>
+                        </div>
+                        <h3>Implementing Virtual Assistants Successfully</h3>
+                        <p>A comprehensive guide to deploying AI virtual assistants in enterprise environments with best practices and case studies.</p>
+                        <button class="article-link" onclick="openArticleModal('virtual-assistant-guide')">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Event Gallery</h2>
+                <p class="section-subtitle">Highlights from our promotional events</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800" alt="Tech Conference">
+                    <div class="gallery-overlay">
+                        <h4>Tech Summit 2025</h4>
+                        <p>London, UK</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1591115765373-5207764f72e7?w=800" alt="Product Launch">
+                    <div class="gallery-overlay">
+                        <h4>Product Launch Event</h4>
+                        <p>Manchester, UK</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=800" alt="Workshop">
+                    <div class="gallery-overlay">
+                        <h4>AI Workshop</h4>
+                        <p>Birmingham, UK</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=800" alt="Networking">
+                    <div class="gallery-overlay">
+                        <h4>Networking Mixer</h4>
+                        <p>Edinburgh, Scotland</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800" alt="Demo">
+                    <div class="gallery-overlay">
+                        <h4>Live Demo Session</h4>
+                        <p>Leeds, UK</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=800" alt="Presentation">
+                    <div class="gallery-overlay">
+                        <h4>Industry Presentation</h4>
+                        <p>Newcastle, UK</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Upcoming Events</h2>
+                <p class="section-subtitle">Join us at our next event</p>
+            </div>
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="event-day">15</span>
+                        <span class="event-month">OCT</span>
+                    </div>
+                    <div class="event-content">
+                        <h3>AI Innovation Summit</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> London Convention Centre, UK</p>
+                        <p><i class="fas fa-clock"></i> 9:00 AM - 5:00 PM</p>
+                        <p class="event-description">Join industry leaders for a day of insights into AI innovation and digital transformation strategies.</p>
+                        <button class="btn btn-small" onclick="openEventModal('AI Innovation Summit', 'October 15, 2025')">Register Now</button>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="event-day">22</span>
+                        <span class="event-month">OCT</span>
+                    </div>
+                    <div class="event-content">
+                        <h3>Virtual Assistant Demo Day</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Sunderland Office & Online</p>
+                        <p><i class="fas fa-clock"></i> 2:00 PM - 4:00 PM</p>
+                        <p class="event-description">Experience live demonstrations of our AI-powered virtual assistant capabilities.</p>
+                        <button class="btn btn-small" onclick="openEventModal('Virtual Assistant Demo Day', 'October 22, 2025')">Register Now</button>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="event-day">05</span>
+                        <span class="event-month">NOV</span>
+                    </div>
+                    <div class="event-content">
+                        <h3>Rapid Prototyping Workshop</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Manchester Tech Hub, UK</p>
+                        <p><i class="fas fa-clock"></i> 10:00 AM - 3:00 PM</p>
+                        <p class="event-description">Hands-on workshop teaching rapid prototyping techniques using AI-powered tools.</p>
+                        <button class="btn btn-small" onclick="openEventModal('Rapid Prototyping Workshop', 'November 5, 2025')">Register Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's discuss how we can help transform your business</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Our Location</h4>
+                            <p>Sunderland, United Kingdom</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone Number</h4>
+                            <p>+44 191 XXX XXXX</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email Address</h4>
+                            <p>info@ai-solutions.co.uk</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Business Hours</h4>
+                            <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="inquiryType">Inquiry Type *</label>
+                        <select id="inquiryType" name="inquiry_type" required>
+                            <option value="general">General Inquiry</option>
+                            <option value="virtual_assistant">Virtual Assistant Solution</option>
+                            <option value="prototyping">Rapid Prototyping</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Company Name *</label>
+                            <input type="text" id="company" name="company" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="country">Country *</label>
+                            <select id="country" name="country" required>
+                                <option value="">Select Country</option>
+                                <option value="United Kingdom">United Kingdom</option>
+                                <option value="United States">United States</option>
+                                <option value="Canada">Canada</option>
+                                <option value="Germany">Germany</option>
+                                <option value="France">France</option>
+                                <option value="Australia">Australia</option>
+                                <option value="India">India</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="jobTitle">Job Title *</label>
+                            <input type="text" id="jobTitle" name="jobTitle" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="jobDetails">Inquiry Purpose / Details *</label>
+                        <textarea id="jobDetails" name="jobDetails" rows="5" required 
+                            placeholder="Please describe your inquiry purpose and requirements in detail..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span class="btn-text">Submit Inquiry</span>
+                        <span class="btn-loading" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i> Sending...
+                        </span>
+                    </button>
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-brain"></i> AI-Solutions</h3>
+                    <p>Innovating the future of digital employee experience through AI-powered solutions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#solutions">Solutions</a></li>
+                        <li><a href="#case-studies">Case Studies</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#events">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#articles">Articles</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Stay updated with our latest news and insights.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" name="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AI-Solutions. All rights reserved. | Based in Sunderland, UK</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Solutions, Case Studies, and Articles -->
+    <div class="content-modal" id="contentModal">
+        <div class="content-modal-overlay" onclick="closeContentModal()"></div>
+        <div class="content-modal-content">
+            <button class="content-modal-close" onclick="closeContentModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="modalContentBody">
+                <!-- Content will be dynamically inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Demo Request Modal -->
+    <div class="content-modal" id="demoModal">
+        <div class="content-modal-overlay" onclick="closeDemoModal()"></div>
+        <div class="content-modal-content">
+            <button class="content-modal-close" onclick="closeDemoModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div style="text-align: center; margin-bottom: 30px;">
+                <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); 
+                    border-radius: 20px; display: inline-flex; align-items: center; justify-content: center; 
+                    font-size: 2.5rem; color: white; margin-bottom: 20px;">
+                    <i class="fas fa-calendar-check"></i>
+                </div>
+                <h2 id="demoModalTitle">Schedule a Demo</h2>
+            </div>
+            <form id="demoForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="demoName">Full Name *</label>
+                        <input type="text" id="demoName" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="demoEmail">Email Address *</label>
+                        <input type="email" id="demoEmail" name="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="demoPhone">Phone Number *</label>
+                        <input type="tel" id="demoPhone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="demoCompany">Company Name *</label>
+                        <input type="text" id="demoCompany" name="company" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="demoCountry">Country *</label>
+                        <select id="demoCountry" name="country" required>
+                            <option value="">Select Country</option>
+                            <option value="United Kingdom">United Kingdom</option>
+                            <option value="United States">United States</option>
+                            <option value="Canada">Canada</option>
+                            <option value="Germany">Germany</option>
+                            <option value="France">France</option>
+                            <option value="Australia">Australia</option>
+                            <option value="India">India</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="demoJobTitle">Job Title *</label>
+                        <input type="text" id="demoJobTitle" name="jobTitle" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="preferredDate">Preferred Demo Date & Time *</label>
+                    <input type="datetime-local" id="preferredDate" name="preferredDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="demoDetails">What would you like to see in the demo? *</label>
+                    <textarea id="demoDetails" name="jobDetails" rows="4" required 
+                        placeholder="Tell us about your requirements and what you'd like to explore..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">
+                    <span class="btn-text">Schedule Demo</span>
+                    <span class="btn-loading" style="display: none;">
+                        <i class="fas fa-spinner fa-spin"></i> Scheduling...
+                    </span>
+                </button>
+                <div id="demoFormMessage" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Event Registration Modal -->
+    <div class="content-modal" id="eventModal">
+        <div class="content-modal-overlay" onclick="closeEventModal()"></div>
+        <div class="content-modal-content">
+            <button class="content-modal-close" onclick="closeEventModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div style="text-align: center; margin-bottom: 30px;">
+                <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); 
+                    border-radius: 20px; display: inline-flex; align-items: center; justify-content: center; 
+                    font-size: 2.5rem; color: white; margin-bottom: 20px;">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h2 id="eventModalTitle">Register for Event</h2>
+            </div>
+            <form id="eventRegistrationForm">
+                <input type="hidden" id="eventName" name="eventName">
+                <input type="hidden" id="eventDate" name="eventDate">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="eventRegName">Full Name *</label>
+                        <input type="text" id="eventRegName" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="eventRegEmail">Email Address *</label>
+                        <input type="email" id="eventRegEmail" name="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="eventRegPhone">Phone Number *</label>
+                        <input type="tel" id="eventRegPhone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="eventRegCompany">Company Name</label>
+                        <input type="text" id="eventRegCompany" name="company">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="eventRegJobTitle">Job Title</label>
+                    <input type="text" id="eventRegJobTitle" name="jobTitle">
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">
+                    <span class="btn-text">Register Now</span>
+                    <span class="btn-loading" style="display: none;">
+                        <i class="fas fa-spinner fa-spin"></i> Registering...
+                    </span>
+                </button>
+                <div id="eventFormMessage" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
